@@ -1,0 +1,23 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: chatbot
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ics
+    username: postgres
+    password: postgres
+  ai:
+    ollama:
+      chat:
+        model: llava
+  vectorstore:
+    pgvector:
+    index-type: HNSW
+    distance-type: COSINE_DISTANCE
+    dimensions: 1536
+    initialize-schema: true
+
+
+
+
